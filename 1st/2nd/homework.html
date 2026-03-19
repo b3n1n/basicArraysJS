@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // Задание 1: Проверка числа
+      const userNumber = prompt("Enter number", "no letters");
+      if (userNumber % 2 == 0) {
+        alert("Your number is even");
+      } else {
+        alert("Your number is odd");
+      }
+
+      // Задание 2: Проверка возраста
+      var age = prompt("Enter age", "no letters");
+
+      if (age < 12) {
+        alert("Ребенок");
+      } else if (age > 12 && age < 18) {
+        alert("Подросток");
+      } else if (age > 18 && age < 60) {
+        alert("Взрослый");
+      } else if (age > 60) {
+        alert("Пенсионер");
+      } else {
+        alert("Wrong number");
+      }
+
+      // Задание 3: Таблица умножения
+
+      for (let i = 1; i < 11; i++) {
+        for (let k = 1; k < 11; k++) {
+          let result = k * i;
+          document.writeln(i + " * " + k + " = " + result + "</br>");
+        }
+        document.writeln("<hr>");
+      }
+
+      // Задание 4: Сумма чисел
+      var UserNumber = parseInt(prompt("Введите число для суммировки: "));
+      var result = 0;
+      for (; UserNumber > 0; UserNumber--) {
+        result += UserNumber;
+      }
+      document.write(result);
+      document.writeln("<hr>")
+
+      // Задание 5: Треугольник
+      let heightOfTriangle = parseInt(prompt("Введите высоту треугольника:"));
+      for (let i = 1; i <= heightOfTriangle; i++) {
+        for (let k = 0; k < i; k++) {
+          document.writeln("*");
+        }
+        document.writeln("<br>");
+      }
+      document.writeln("<hr>")
+
+      // Задание 6: Равнобедренный треугольник
+      let heightOfIsoscelesTriangle = parseInt(
+        prompt("Введите высоту равнобедренного треугольника:"),
+      );
+      for (let i = 1; i <= heightOfIsoscelesTriangle; i++) {
+        for (let l = 0; l < heightOfIsoscelesTriangle - i; l++) {
+          document.writeln("&nbsp&nbsp");
+        }
+        for (let k = 0; k < 2 * i - 1; k++) {
+          document.writeln("*");
+        }
+        document.writeln("</br>");
+      }
+
+      document.writeln("<hr>")
+      // Задание 7: Пустой прямоугольник
+
+      let heightOfEmptyRectangle = parseInt(prompt("Введите высоту прямоугольника:"));
+      let width = parseInt(prompt("Введите ширину прямоугольника:"));
+      for (let i = 1; i <= heightOfEmptyRectangle; i++) {
+        if (i === 1 || i === heightOfEmptyRectangle) {
+          console.log("*".repeat(width));
+        } else {
+          console.log("*" + "  ".repeat(width - 2) + "*");
+        }
+
+        if (i === 1 || i === heightOfEmptyRectangle) {
+          for (let k = 0; k < width; k++) {
+            document.writeln("*");
+          }
+        } else {
+          document.writeln("*");
+          for (let l = 0; l < width - 2; l++) {
+            document.writeln("&nbsp&nbsp");
+          }
+          document.writeln("*");
+        }
+        document.writeln("</br>");
+      }
+
+      document.writeln("<hr>")
+      // Задание 8: Ромб
+
+      let heightOfRhombus = parseInt(prompt("Введите высоту ромба (половина высоты):"));
+      for (let i = 1; i <= heightOfRhombus; i++) {
+        console.log(" ".repeat(heightOfRhombus - i) + "*".repeat(2 * i - 1));
+      }
+      for (let i = heightOfRhombus - 1; i >= 1; i--) {
+        console.log(" ".repeat(heightOfRhombus - i) + "*".repeat(2 * i - 1));
+      }
+
+      for (let i = 0; i <= heightOfRhombus; i++) {
+        for (let k = 0; k < heightOfRhombus - i; k++) {
+          document.writeln("&nbsp&nbsp");
+        }
+        for (let l = 0; l < 2 * i - 1; l++) {
+          document.writeln("*");
+        }
+        document.writeln("</br>");
+      }
+
+      for (let i = heightOfRhombus - 1; i >= 1; i--) {
+        for (let k = 0; k < heightOfRhombus - i; k++) {
+          document.writeln("&nbsp&nbsp");
+        }
+        for (let l = 0; l < 2 * i - 1; l++) {
+          document.writeln("*");
+        }
+        document.writeln("</br>");
+      }
+
+    </script>
+  </body>
+</html>
