@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 1. Даны два массива: ['a', 'b', 'c'] и [1, 2, 3]. Объедините их вместе.
+      var wordArray = ["a", "b", "c"];
+      var numArray = [1, 2, 3];
+      var resultArray = wordArray.concat(numArray);
+      document.writeln(resultArray);
+
+      document.writeln("<br>");
+      // 2. Дан массив ['a', 'b', 'c']. Добавьте ему до конца элементы 1, 2, 3.
+      wordArray.push(1, 2, 3);
+      document.writeln(wordArray);
+
+      document.writeln("<br>");
+      // 3. Дан массив [1, 2, 3]. Сделайте из него массив [3, 2, 1].
+      document.writeln(numArray.reverse());
+
+      document.writeln("<br>");
+      // 4. Дан массив [1, 2, 3]. Добавьте ему до конца элементы 4, 5, 6.
+      numArray.sort();
+      numArray.push(4, 5, 6);
+      document.writeln(numArray);
+
+      document.writeln("<br>");
+      // 5. Дан массив [1, 2, 3]. Добавьте ему в начало элементы 4, 5, 6.
+      numArray = [1, 2, 3];
+      numArray.unshift(4, 5, 6);
+      document.writeln(numArray);
+
+      document.writeln("<br>");
+      // 6. Дан массив ['js', 'css', 'jq']. Выведите первый элемент на экран.
+      var languages = ["js", "css", "jq"];
+      document.writeln(languages[0]);
+
+      document.writeln("<br>");
+      // 7. Дан массив [1, 2, 3, 4, 5]. С помощью метода slice запишите новые элементы [1, 2, 3].
+      numArray = [1, 2, 3, 4, 5];
+      var temp = numArray.slice(0, 3);
+      document.writeln(temp);
+
+      document.writeln("<br>");
+      // 8. Дан массив [1, 2, 3, 4, 5]. С помощью метода splice преобразовать массив в [1, 4, 5].
+      numArray = [1, 2, 3, 4, 5];
+      temp = numArray.splice(1, 2);
+      document.writeln(numArray);
+
+      document.writeln("<br>");
+      // 9. Дан массив [1, 2, 3, 4, 5]. С помощью метода splice преобразовать массив на [1, 2, 10, 3, 4, 5].
+      numArray = [1, 2, 3, 4, 5];
+      temp = numArray.splice(2, 0, 10);
+      document.writeln(numArray);
+
+      document.writeln("<br>");
+      // 10. Дан массив [3, 4, 1, 2, 7]. Отсортируйте его.
+      numArray = [3, 4, 1, 2, 7];
+      document.writeln(numArray.sort());
+
+      document.writeln("<br>");
+      // 11. Дан массив с элементами 'Привет, ', 'мир' и '!'. Требуется вывести на экран фразу 'Привет, мир!'.
+      wordArray = ["Привет, ", "мир", "!"];
+      document.writeln(wordArray.join(""));
+
+      document.writeln("<br>");
+      // 12. Дан массив ['Привет, ', 'мир', '!']. Необходимо записать в нулевой элемент этого массива слово 'Пока, '(то есть вместо слова 'Привет,' будет 'Пока, ').
+      wordArray = ["Привет, ", "мир", "!"];
+      wordArray.splice(0, 1, "Пока, ");
+      document.writeln(wordArray.join(""));
+
+      document.writeln("<br>");
+      // 13. Создайте массив arr с элементами 1, 2, 3, 4, 5 двумя разными способами.
+      numArray = [1, 2, 3, 4, 5];
+      var numArrayWithObj = new Array(1, 2, 3, 4, 5);
+      document.writeln(numArray);
+      document.writeln(numArrayWithObj);
+
+      document.writeln("<br>");
+      // 14. Дан многомерный массив arr:
+      var arr = [
+        ["голубой", "красный", "зеленый"],
+        ["blue", "red", "green"],
+      ];
+      // Выведите с его помощью слово 'голубой' 'blue'.
+      document.writeln(arr[0][0] + " " + arr[1][0]);
+
+      document.writeln("<br>");
+      // 15. Создайте массив arr = ['a', 'b', 'c', 'd'] и с помощью его выведите на экран строку 'a+b, c+d'.
+      arr = ["a", "b", "c", "d"];
+      document.writeln(arr[0] + "+" + arr[1] + ", " + arr[2] + "+" + arr[3]);
+
+      document.writeln("<br>");
+      // 16. Спросите у пользователя количество элементов массива. Исходя из данных, которые ввел пользователь создайте массив на то количество элементов, которое передал пользователь. в каждом индексе массива сохраняйте число, которое будет показывать номер элемента массива.
+      var UserNumber = parseInt(prompt("Enter number of elements in Array: "));
+      UserArray = new Array(UserNumber);
+      for (let i = 0; i < UserArray.length; i++) {
+        UserArray[i] = i + 1;
+      }
+      document.writeln(UserArray);
+
+      document.writeln("<br>");
+      // 17. Сделайте так, чтобы из массива, который вы создали выше, вывелись все нечетные числа в параграфе, а четные в span с красным фоном.
+      for (let i = 0; i < UserArray.length; i++) {
+        if (UserArray[i] % 2 == 0) {
+          document.writeln(
+            "<span style='background-color:red'>" + UserArray[i] + "</span>",
+          );
+        } else {
+          document.writeln("<p>" + UserArray[i] + "</p>");
+        }
+      }
+
+      document.writeln("<br>");
+      // 18. Напишите код, который преобразует и объединяет все элементы массива в одно строковое значение. Элементы массива будут разделены запятой.
+      var vegetables = ["Капуста", "Репа", "Редиска", "Морковка"];
+      // Ваш код
+      var str1 = vegetables.toString();
+      document.write(str1); // "Капуста, Репа, Редиска, Морковка"
+    </script>
+  </body>
+</html>
